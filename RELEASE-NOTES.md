@@ -11,6 +11,8 @@ Sillpa llega al canal de distribución gratuita de Piskore Labs, una iniciativa 
 
 Certificado de firma SHA-256: `67388dee8a3a73d83b678f4c3a4fa4d62b04db57efbbde8bd59227e32e12b93b`. Consulta `SHA256SUMS` en los archivos de esta versión.
 
+Compilación 7: 45 pruebas unitarias aprobadas, lint sin errores, APK firmado y compatible con páginas de 16 KB. Actualización instalada y abierta en el emulador Android 16 de 16 KB.
+
 Esta edición se publica como prueba pública. La validación en dispositivos físicos y la publicación en Google Play están pendientes.
 
 [Web oficial](https://piskoreai.tech/sillpa/) · [Privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [Licencia](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE)
