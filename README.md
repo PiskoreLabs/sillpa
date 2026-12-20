@@ -8,6 +8,14 @@ Sillpa Simple convierte tu pantalla de inicio de Android en un espacio sencillo 
 
 [Descargar Sillpa Simple 1.0.5](https://github.com/PiskoreLabs/sillpa/releases/tag/v1.0.5) · [Web oficial](https://piskoreai.tech/sillpa/) · [Política de privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/)
 
+## Presentación de Sillpa / Product introduction
+
+[![Ver la presentación de Sillpa Simple en inglés](media/Sillpa-Introduction-EN.jpg)](https://piskoreai.tech/sillpa/#video)
+
+Demostración de 44 segundos de la versión 1.0.5, grabada en el emulador. Narración en inglés y subtítulos en español e inglés.
+
+[Reproducir video / Watch video](https://piskoreai.tech/sillpa/#video) · [Descargar MP4](https://github.com/PiskoreLabs/sillpa/releases/download/v1.0.5/Sillpa-Introduction-EN.mp4) · [Captions EN](media/captions-en.vtt) · [Subtítulos ES](media/captions-es.vtt)
+
 ## Funciones
 
 - Acceso a favoritas y búsqueda por nombre o alias.

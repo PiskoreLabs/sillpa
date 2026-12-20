@@ -20,3 +20,7 @@ Esta edición se publica como prueba pública. La validación en dispositivos f�
 ---
 
 Sillpa joins Piskore Labs. The welcome screen and Help link to its official product page. Install the signed APK on Android 10 or newer. This public preview is free, with local statistics, focus modes and voluntary usage limits. Physical-device testing and Google Play publication are pending.
+
+## Presentación oficial / Official introduction
+
+[Reproducir la presentación de Sillpa](https://piskoreai.tech/sillpa/#video), grabada en el emulador con Sillpa Simple 1.0.5. El MP4 en inglés está disponible entre los archivos de esta versión. La página oficial ofrece subtítulos en español e inglés.
