@@ -6,7 +6,7 @@
 
 Sillpa Simple convierte tu pantalla de inicio de Android en un espacio sencillo para acceder a tus aplicaciones esenciales, gestionar el tiempo de pantalla y practicar la concentración.
 
-[Descargar Sillpa Simple 1.0.5](https://github.com/PiskoreLabs/sillpa/releases/tag/v1.0.5) · [Web oficial](https://piskoreai.tech/sillpa/) · [Política de privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/)
+[Descargar Sillpa Simple 1.1.0](https://github.com/PiskoreLabs/sillpa/releases/tag/v1.1.0) · [Web oficial](https://piskoreai.tech/sillpa/) · [Política de privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/)
 
 ## Presentación de Sillpa / Product introduction
 
@@ -19,7 +19,9 @@ Demostración de 44 segundos de la versión 1.0.5, grabada en el emulador. Narra
 ## Funciones
 
 - Acceso a favoritas y búsqueda por nombre o alias.
-- Límites diarios por aplicación, por familias o para todo el catálogo de apps.
+- Límites diarios por aplicación, familias o todo el catálogo, con aviso discreto de un minuto y regreso al inicio al agotar un límite de bloqueo.
+- Familias sugeridas de redes sociales, vídeos, juegos y compras.
+- Reducción gradual basada en tu historial de uso y apariencia sobria con tamaño de texto ajustable.
 - Modos de concentración, temporizadores, horarios y gestos configurables.
 - Estadísticas de uso en el dispositivo, con permiso opcional.
 - Sin cuentas, publicidad ni conexión a Internet dentro de la aplicación.
@@ -32,12 +34,13 @@ Demostración de 44 segundos de la versión 1.0.5, grabada en el emulador. Narra
 
 ## Instalar
 
-1. Descarga `Sillpa-Simple-1.0.5.apk` desde [Releases](https://github.com/PiskoreLabs/sillpa/releases/tag/v1.0.5).
+1. Descarga `Sillpa-Simple-1.1.0.apk` desde [Releases](https://github.com/PiskoreLabs/sillpa/releases/tag/v1.1.0).
 2. Comprueba el SHA-256 publicado e instala el APK firmado siguiendo los avisos de Android.
 3. Abre Sillpa Simple y elige **Usar como inicio predeterminado**.
-4. Activa Acceso de uso si quieres estadísticas y límites acumulados.
+4. Activa Acceso de uso para estadísticas y límites acumulados.
+5. En **Ajustes → Permisos e inicio**, acepta la protección durante el uso y activa Accesibilidad para recibir avisos y regresar al inicio al agotar el tiempo.
 
-Requiere Android 10 o superior. Esta es una versión de prueba pública, validada en emulador. La validación en teléfonos físicos y el lanzamiento en Google Play están pendientes. Los límites en Simple se comprueban al abrir aplicaciones desde Sillpa. Puedes cambiar de launcher desde los ajustes de Android.
+Requiere Android 10 o superior. Esta es una versión de prueba pública, validada en emulador. La validación en teléfonos físicos y el lanzamiento en Google Play están pendientes. La protección durante el uso es voluntaria y requiere Accesibilidad activa. Los límites diarios acumulados requieren además Acceso de uso. Puedes cambiar de launcher o retirar los permisos desde Android.
 
 ## Licencia y soporte
 
@@ -49,4 +52,4 @@ Mantenedor: [Zapayox30](https://github.com/Zapayox30). Contacto: sandrorgx30@gma
 
 ## English
 
-Sillpa Simple is a free minimal Android launcher by Piskore Labs, part of PiskoreAI. Choose favorites, set voluntary usage limits and focus modes, and view local usage statistics. Download the signed APK from the official release. Android 10 or newer is required. This is a public preview; physical device testing and Google Play publication are pending. All usage data stays on the device. The original, unmodified APK may be used and shared free of charge under the [license](LICENSE).
+Sillpa Simple is a free minimal Android launcher by Piskore Labs, part of PiskoreAI. Choose favorites, set voluntary usage limits and focus modes, and view local usage statistics. With optional Usage access and Accessibility protection enabled, Sillpa shows a one-minute warning and returns home at blocking limits. Download the signed APK from the official release. Android 10 or newer is required. This is a public preview; physical device testing and Google Play publication are pending. All usage data stays on the device. The original, unmodified APK may be used and shared free of charge under the [license](LICENSE).
