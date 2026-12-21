@@ -17,7 +17,7 @@
 
 La app funciona sin cuenta, publicidad ni conexión a Internet. Los identificadores de aplicaciones, reglas y estadísticas se procesan localmente. La edición 1.1.0 sigue siendo una prueba pública, con pruebas en emulador y validación física pendiente.
 
-[Web oficial](https://piskoreai.tech/sillpa/) · [Privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [Licencia](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE)
+[Web oficial](https://sillpa.piskoreai.tech/es/) · [Privacidad](https://sillpa.piskoreai.tech/es/privacidad/) · [Licencia](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE)
 
 
 ## Sillpa Simple 1.0.5 · Prueba pública
@@ -37,8 +37,8 @@ Compilación 7: 45 pruebas unitarias aprobadas, lint sin errores, APK firmado y 
 
 Esta edición se publica como prueba pública. La validación en dispositivos físicos y la publicación en Google Play están pendientes.
 
-[Web oficial](https://piskoreai.tech/sillpa/) · [Privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [Licencia](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE)
+[Web oficial](https://sillpa.piskoreai.tech/es/) · [Privacidad](https://sillpa.piskoreai.tech/es/privacidad/) · [Licencia](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE)
 
 ### Presentación oficial
 
-[Reproducir la presentación de Sillpa](https://piskoreai.tech/sillpa/#video), grabada en el emulador con Sillpa Simple 1.0.5. El MP4 en inglés está disponible entre los archivos de esta versión. La página oficial ofrece subtítulos en español e inglés.
+[Reproducir la presentación de Sillpa](https://sillpa.piskoreai.tech/es/#video), grabada en el emulador con Sillpa Simple 1.0.5. El MP4 en inglés está disponible entre los archivos de esta versión. La página oficial ofrece subtítulos en español e inglés.

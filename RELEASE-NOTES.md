@@ -17,7 +17,7 @@
 
 The app works without an account, ads or an Internet connection. App identifiers, rules and usage statistics are processed locally. Version 1.1.0 remains a public preview with emulator testing completed and physical device testing pending.
 
-[Official website](https://piskoreai.tech/sillpa/) · [Privacy policy (Spanish)](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [License](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE) · [English license translation](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE.en.md)
+[Official website](https://sillpa.piskoreai.tech/) · [Privacy policy](https://sillpa.piskoreai.tech/privacy/) · [License](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE) · [English license translation](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE.en.md)
 
 ## Sillpa Simple 1.0.5 · Public preview
 
@@ -36,8 +36,8 @@ Signing certificate SHA-256: `67388dee8a3a73d83b678f4c3a4fa4d62b04db57efbbde8bd5
 
 This edition is a public preview. Physical device testing and Google Play publication are pending.
 
-[Official website](https://piskoreai.tech/sillpa/) · [Privacy policy (Spanish)](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [License](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE) · [English license translation](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE.en.md)
+[Official website](https://sillpa.piskoreai.tech/) · [Privacy policy](https://sillpa.piskoreai.tech/privacy/) · [License](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE) · [English license translation](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE.en.md)
 
 ### Official introduction
 
-[Watch the Sillpa introduction](https://piskoreai.tech/sillpa/#video), recorded in an Android emulator with Sillpa Simple 1.0.5. The English MP4 is available among this release's assets. English and Spanish captions are available on the official product page.
+[Watch the Sillpa introduction](https://sillpa.piskoreai.tech/#video), recorded in an Android emulator with Sillpa Simple 1.0.5. The English MP4 is available among this release's assets. English and Spanish captions are available on the official product page.

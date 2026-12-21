@@ -8,15 +8,15 @@
 
 Sillpa Simple convierte tu pantalla de inicio de Android en un espacio sencillo para acceder a tus aplicaciones esenciales, gestionar el tiempo de pantalla y practicar la concentración.
 
-[Descargar la versión más reciente de Sillpa Simple](https://piskoreai.tech/sillpa/descargar/) · [Publicaciones oficiales](https://github.com/PiskoreLabs/sillpa/releases) · [Web oficial](https://piskoreai.tech/sillpa/) · [Política de privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/)
+[Descargar la versión más reciente de Sillpa Simple](https://sillpa.piskoreai.tech/download/) · [Publicaciones oficiales](https://github.com/PiskoreLabs/sillpa/releases) · [Web oficial](https://sillpa.piskoreai.tech/es/) · [Política de privacidad](https://sillpa.piskoreai.tech/es/privacidad/)
 
 ## Presentación de Sillpa
 
-[![Ver la presentación de Sillpa Simple en inglés](media/Sillpa-Introduction-EN.jpg)](https://piskoreai.tech/sillpa/#video)
+[![Ver la presentación de Sillpa Simple en inglés](media/Sillpa-Introduction-EN.jpg)](https://sillpa.piskoreai.tech/es/#video)
 
 Demostración de 44 segundos de la versión 1.0.5, grabada en el emulador. Narración en inglés y subtítulos en español e inglés.
 
-[Reproducir video](https://piskoreai.tech/sillpa/#video) · [Descargar MP4](https://github.com/PiskoreLabs/sillpa/releases/download/v1.0.5/Sillpa-Introduction-EN.mp4) · [Subtítulos EN](media/captions-en.vtt) · [Subtítulos ES](media/captions-es.vtt)
+[Reproducir video](https://sillpa.piskoreai.tech/es/#video) · [Descargar MP4](https://github.com/PiskoreLabs/sillpa/releases/download/v1.0.5/Sillpa-Introduction-EN.mp4) · [Subtítulos EN](media/captions-en.vtt) · [Subtítulos ES](media/captions-es.vtt)
 
 ## Funciones
 
@@ -36,7 +36,7 @@ Demostración de 44 segundos de la versión 1.0.5, grabada en el emulador. Narra
 
 ## Instalar
 
-1. Descarga el APK más reciente desde el [enlace permanente de descarga](https://piskoreai.tech/sillpa/descargar/) o consulta las [publicaciones oficiales](https://github.com/PiskoreLabs/sillpa/releases).
+1. Descarga el APK más reciente desde el [enlace permanente de descarga](https://sillpa.piskoreai.tech/download/) o consulta las [publicaciones oficiales](https://github.com/PiskoreLabs/sillpa/releases).
 2. Comprueba el SHA-256 publicado e instala el APK firmado siguiendo los avisos de Android.
 3. Abre Sillpa Simple y elige **Usar como inicio predeterminado**.
 4. Activa Acceso de uso para estadísticas y límites acumulados.

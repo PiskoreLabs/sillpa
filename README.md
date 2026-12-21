@@ -8,15 +8,15 @@ Sillpa Simple is a free minimalist Android launcher for digital wellbeing. Make 
 
 Developed by [Piskore Labs](https://github.com/PiskoreLabs), an initiative of PiskoreAI.
 
-[Download Sillpa Simple](https://piskoreai.tech/sillpa/descargar/) · [Official releases](https://github.com/PiskoreLabs/sillpa/releases) · [Official website](https://piskoreai.tech/sillpa/) · [Privacy policy (Spanish)](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [Español](README.es.md)
+[Download Sillpa Simple](https://sillpa.piskoreai.tech/download/) · [Official releases](https://github.com/PiskoreLabs/sillpa/releases) · [Official website](https://sillpa.piskoreai.tech/) · [Privacy policy](https://sillpa.piskoreai.tech/privacy/) · [Español](README.es.md)
 
 ## See Sillpa in action
 
-[![Watch the Sillpa Simple product introduction](media/Sillpa-Introduction-EN.jpg)](https://piskoreai.tech/sillpa/#video)
+[![Watch the Sillpa Simple product introduction](media/Sillpa-Introduction-EN.jpg)](https://sillpa.piskoreai.tech/#video)
 
 A 44-second demonstration of Sillpa Simple 1.0.5, recorded on an Android emulator. English narration with English and Spanish captions.
 
-[Watch the introduction](https://piskoreai.tech/sillpa/#video) · [Download MP4](https://github.com/PiskoreLabs/sillpa/releases/download/v1.0.5/Sillpa-Introduction-EN.mp4) · [English captions](media/captions-en.vtt) · [Spanish subtitles](media/captions-es.vtt)
+[Watch the introduction](https://sillpa.piskoreai.tech/#video) · [Download MP4](https://github.com/PiskoreLabs/sillpa/releases/download/v1.0.5/Sillpa-Introduction-EN.mp4) · [English captions](media/captions-en.vtt) · [Spanish subtitles](media/captions-es.vtt)
 
 ## Features
 
@@ -41,7 +41,7 @@ Screenshots from Sillpa Simple 1.1.0 on an Android emulator.
 
 ## Installation
 
-1. Download the latest signed APK from the [permanent download link](https://piskoreai.tech/sillpa/descargar/) or the [official releases](https://github.com/PiskoreLabs/sillpa/releases).
+1. Download the latest signed APK from the [permanent download link](https://sillpa.piskoreai.tech/download/) or the [official releases](https://github.com/PiskoreLabs/sillpa/releases).
 2. Verify the published SHA-256 checksum and install the APK using Android's installation prompts.
 3. Open Sillpa Simple and choose **Set as default home**.
 4. Enable Usage Access if you want usage statistics and accumulated time limits.
