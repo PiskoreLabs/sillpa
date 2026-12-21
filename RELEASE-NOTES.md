@@ -1,45 +1,43 @@
-## Sillpa Simple 1.1.0 · Public preview / Prueba pública
+# Sillpa Simple release notes
 
-- Protección durante el uso con consentimiento voluntario y Accesibilidad. Aviso discreto cuando queda un minuto y regreso al inicio al agotar un límite de bloqueo.
-- Los límites agotados bloquean nuevas aperturas mientras la regla esté activa. Las apps esenciales siguen disponibles.
-- Familias sugeridas de redes sociales, vídeos, juegos y compras con selección de apps instaladas y límites compartidos.
-- Propuesta de reducción gradual del tiempo de pantalla a partir de días completos de uso registrado.
-- Tamaño de texto aplicado al inicio y menús, estilo monoespaciado y apariencia sobria.
-- Gestos predeterminados de Cámara a la izquierda y Teléfono a la derecha, personalizables desde Ajustes.
+[Español](RELEASE-NOTES.es.md)
 
-**Actualización:** instala encima de la edición Simple anterior para conservar tus preferencias. Concede Acceso de uso y, desde Ajustes → Permisos e inicio, acepta y activa la protección de Accesibilidad si quieres aplicar el bloqueo mientras utilizas otra app. Los permisos se pueden retirar desde la configuración. Android 10 o posterior.
+## Sillpa Simple 1.1.0 · Public preview
 
-**Verificación de la compilación 8.** 51 pruebas unitarias aprobadas, lint sin errores, firma y alineación verificadas. En un emulador Android 15, una app de prueba regresó al inicio en 60,36 s con un límite de un minuto. Se comprobó la reapertura bloqueada y un cupo compartido entre dos apps de prueba. El certificado de firma SHA-256 conserva la identidad de la versión anterior (`67388dee8a3a73d83b678f4c3a4fa4d62b04db57efbbde8bd59227e32e12b93b`). Consulta `SHA256SUMS` de esta versión.
+- Optional in-use protection with explicit consent and Android Accessibility. A discreet warning appears when one minute remains, and Sillpa returns to Home when a blocking limit is reached.
+- Apps with exhausted budgets are prevented from opening again while the rule is active. Essential apps remain available.
+- Suggested families for social media, video, gaming and shopping, with selection of installed apps and shared time limits.
+- Gradual screen time reduction suggestions based on complete days of recorded use.
+- Adjustable text size across Home and menus, monospaced text and a plain appearance.
+- Default Camera and Phone gestures (swipe left and right respectively), customizable in Settings.
 
-La app funciona sin cuenta, publicidad ni conexión a Internet. Los identificadores de aplicaciones, reglas y estadísticas se procesan localmente. La edición 1.1.0 sigue siendo una prueba pública, con pruebas en emulador y validación física pendiente.
+**Updating.** Install over the previous signed Simple edition to keep your preferences. Grant Usage Access and, under Settings → Permissions and home, consent to and enable Accessibility protection if you want limits enforced while using another app. Permissions can be revoked from Settings. Requires Android 10 or later.
 
-[Web oficial](https://piskoreai.tech/sillpa/) · [Privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [Licencia](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE)
+**Build 8 verification.** All 51 unit tests passed. Lint reported no errors, and APK signing and alignment were verified. On an Android 15 emulator, a test app returned to Home in 60.36 seconds with a one-minute limit. Reopening was blocked and a shared time budget across two test apps was verified. The signing certificate SHA-256 retains the identity of the previous version (`67388dee8a3a73d83b678f4c3a4fa4d62b04db57efbbde8bd59227e32e12b93b`). See `SHA256SUMS` in the release assets.
 
-**English:** Optional protection while using apps, one-minute warning, return home at blocking limits, suggested app families, gradual reduction, effective text sizing, plain appearance and customizable Camera/Phone gestures. Install over the previous signed Simple version; enable Usage access and optional Accessibility protection in Settings. This public preview was tested in an emulator.
+The app works without an account, ads or an Internet connection. App identifiers, rules and usage statistics are processed locally. Version 1.1.0 remains a public preview with emulator testing completed and physical device testing pending.
 
-## Sillpa Simple 1.0.5 · Public preview / Prueba pública
+[Official website](https://piskoreai.tech/sillpa/) · [Privacy policy (Spanish)](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [License](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE) · [English license translation](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE.en.md)
 
-Sillpa llega al canal de distribución gratuita de Piskore Labs, una iniciativa de PiskoreAI.
+## Sillpa Simple 1.0.5 · Public preview
 
-- Nueva identidad del producto en la bienvenida y Ayuda, con acceso a su página oficial.
-- Favoritos, búsqueda, gestos personalizables y guía interactiva.
-- Límites diarios individuales, compartidos y generales, modos de enfoque y estadísticas locales.
-- Sin publicidad, cuentas ni conexión en la aplicación. Acceso de uso opcional.
+Sillpa joins the free distribution channel of Piskore Labs, an initiative of PiskoreAI.
 
-**Instalación:** descarga el APK firmado, comprueba su SHA-256 y abre el archivo en Android 10 o posterior. La edición Simple aplica reglas al abrir apps desde Sillpa.
+- New product identity in the welcome screen and Help, with a link to the official product page.
+- Favorites, search, customizable gestures and an interactive guide.
+- Individual, shared and overall daily app limits, focus modes and local usage statistics.
+- No ads, accounts or Internet connection within the app. Optional Usage Access.
 
-Certificado de firma SHA-256: `67388dee8a3a73d83b678f4c3a4fa4d62b04db57efbbde8bd59227e32e12b93b`. Consulta `SHA256SUMS` en los archivos de esta versión.
+**Installation.** Download the signed APK, verify its SHA-256 checksum and open it on Android 10 or later. The Simple edition applies its rules when apps are opened from Sillpa.
 
-Compilación 7: 45 pruebas unitarias aprobadas, lint sin errores, APK firmado y compatible con páginas de 16 KB. Actualización instalada y abierta en el emulador Android 16 de 16 KB.
+Signing certificate SHA-256: `67388dee8a3a73d83b678f4c3a4fa4d62b04db57efbbde8bd59227e32e12b93b`. See `SHA256SUMS` in the release assets.
 
-Esta edición se publica como prueba pública. La validación en dispositivos físicos y la publicación en Google Play están pendientes.
+**Build 7.** All 45 unit tests passed, lint reported no errors, and the APK was signed and compatible with 16 KB memory pages. The update was installed and opened on an Android 16 emulator with 16 KB pages.
 
-[Web oficial](https://piskoreai.tech/sillpa/) · [Privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [Licencia](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE)
+This edition is a public preview. Physical device testing and Google Play publication are pending.
 
----
+[Official website](https://piskoreai.tech/sillpa/) · [Privacy policy (Spanish)](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [License](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE) · [English license translation](https://github.com/PiskoreLabs/sillpa/blob/main/LICENSE.en.md)
 
-Sillpa joins Piskore Labs. The welcome screen and Help link to its official product page. Install the signed APK on Android 10 or newer. This public preview is free, with local statistics, focus modes and voluntary usage limits. Physical-device testing and Google Play publication are pending.
+### Official introduction
 
-## Presentación oficial / Official introduction
-
-[Reproducir la presentación de Sillpa](https://piskoreai.tech/sillpa/#video), grabada en el emulador con Sillpa Simple 1.0.5. El MP4 en inglés está disponible entre los archivos de esta versión. La página oficial ofrece subtítulos en español e inglés.
+[Watch the Sillpa introduction](https://piskoreai.tech/sillpa/#video), recorded in an Android emulator with Sillpa Simple 1.0.5. The English MP4 is available among this release's assets. English and Spanish captions are available on the official product page.

@@ -2,54 +2,59 @@
 
 # Sillpa — Minimal Launcher
 
-**Un producto de Piskore Labs, una iniciativa de PiskoreAI.**
+**Fewer distractions. More life.**
 
-Sillpa Simple convierte tu pantalla de inicio de Android en un espacio sencillo para acceder a tus aplicaciones esenciales, gestionar el tiempo de pantalla y practicar la concentración.
+Sillpa Simple is a free minimalist Android launcher for digital wellbeing. Make your favorite apps easy to reach, reduce distracting screen time and make room for focused work, study and everyday life.
 
-[Descargar la versión más reciente de Sillpa Simple](https://piskoreai.tech/sillpa/descargar/) · [Publicaciones oficiales](https://github.com/PiskoreLabs/sillpa/releases) · [Web oficial](https://piskoreai.tech/sillpa/) · [Política de privacidad](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/)
+Developed by [Piskore Labs](https://github.com/PiskoreLabs), an initiative of PiskoreAI.
 
-## Presentación de Sillpa / Product introduction
+[Download Sillpa Simple](https://piskoreai.tech/sillpa/descargar/) · [Official releases](https://github.com/PiskoreLabs/sillpa/releases) · [Official website](https://piskoreai.tech/sillpa/) · [Privacy policy (Spanish)](https://sillpa-privacidad.piskore-labs.workers.dev/sillpa/privacidad/) · [Español](README.es.md)
 
-[![Ver la presentación de Sillpa Simple en inglés](media/Sillpa-Introduction-EN.jpg)](https://piskoreai.tech/sillpa/#video)
+## See Sillpa in action
 
-Demostración de 44 segundos de la versión 1.0.5, grabada en el emulador. Narración en inglés y subtítulos en español e inglés.
+[![Watch the Sillpa Simple product introduction](media/Sillpa-Introduction-EN.jpg)](https://piskoreai.tech/sillpa/#video)
 
-[Reproducir video / Watch video](https://piskoreai.tech/sillpa/#video) · [Descargar MP4](https://github.com/PiskoreLabs/sillpa/releases/download/v1.0.5/Sillpa-Introduction-EN.mp4) · [Captions EN](media/captions-en.vtt) · [Subtítulos ES](media/captions-es.vtt)
+A 44-second demonstration of Sillpa Simple 1.0.5, recorded on an Android emulator. English narration with English and Spanish captions.
 
-## Funciones
+[Watch the introduction](https://piskoreai.tech/sillpa/#video) · [Download MP4](https://github.com/PiskoreLabs/sillpa/releases/download/v1.0.5/Sillpa-Introduction-EN.mp4) · [English captions](media/captions-en.vtt) · [Spanish subtitles](media/captions-es.vtt)
 
-- Acceso a favoritas y búsqueda por nombre o alias.
-- Límites diarios por aplicación, familias o todo el catálogo, con aviso discreto de un minuto y regreso al inicio al agotar un límite de bloqueo.
-- Familias sugeridas de redes sociales, vídeos, juegos y compras.
-- Reducción gradual basada en tu historial de uso y apariencia sobria con tamaño de texto ajustable.
-- Modos de concentración, temporizadores, horarios y gestos configurables.
-- Estadísticas de uso en el dispositivo, con permiso opcional.
-- Sin cuentas, publicidad ni conexión a Internet dentro de la aplicación.
+## Features
+
+- A customizable, text-first home screen with favorites and app search by name or alias.
+- Individual, shared and overall daily app time limits. With optional in-use protection enabled, Sillpa warns you when one minute remains and returns to Home when a blocking limit is reached.
+- Suggested app families for social media, video, games and shopping, with shared time budgets.
+- Gradual screen time reduction based on your recorded usage, a plain appearance and adjustable text size.
+- Focus modes, timers, schedules and customizable gestures.
+- On-device screen time and app launch statistics with optional Usage Access.
+- Offline operation, no accounts, ads or remote app analytics.
+- English and Spanish interfaces. Change your language in Settings.
 
 <p>
-  <img src="screenshots/01-inicio.png" alt="Inicio minimalista" width="180" />
-  <img src="screenshots/05-uso.png" alt="Estadísticas de uso" width="180" />
-  <img src="screenshots/06-enfoque.png" alt="Modos de enfoque" width="180" />
+  <img src="screenshots/en/home.png" alt="Minimalist Sillpa home screen" width="155" />
+  <img src="screenshots/en/limit.png" alt="Overall daily time limit" width="155" />
+  <img src="screenshots/en/families.png" alt="Shared app time limits" width="155" />
+  <img src="screenshots/en/focus.png" alt="Focus modes" width="155" />
+  <img src="screenshots/en/usage.png" alt="Local screen time statistics" width="155" />
 </p>
 
-## Instalar
+Screenshots from Sillpa Simple 1.1.0 on an Android emulator.
 
-1. Descarga el APK más reciente desde el [enlace permanente de descarga](https://piskoreai.tech/sillpa/descargar/) o consulta las [publicaciones oficiales](https://github.com/PiskoreLabs/sillpa/releases).
-2. Comprueba el SHA-256 publicado e instala el APK firmado siguiendo los avisos de Android.
-3. Abre Sillpa Simple y elige **Usar como inicio predeterminado**.
-4. Activa Acceso de uso para estadísticas y límites acumulados.
-5. En **Ajustes → Permisos e inicio**, acepta la protección durante el uso y activa Accesibilidad para recibir avisos y regresar al inicio al agotar el tiempo.
+## Installation
 
-Requiere Android 10 o superior. Esta es una versión de prueba pública, validada en emulador. La validación en teléfonos físicos y el lanzamiento en Google Play están pendientes. La protección durante el uso es voluntaria y requiere Accesibilidad activa. Los límites diarios acumulados requieren además Acceso de uso. Puedes cambiar de launcher o retirar los permisos desde Android.
+1. Download the latest signed APK from the [permanent download link](https://piskoreai.tech/sillpa/descargar/) or the [official releases](https://github.com/PiskoreLabs/sillpa/releases).
+2. Verify the published SHA-256 checksum and install the APK using Android's installation prompts.
+3. Open Sillpa Simple and choose **Set as default home**.
+4. Enable Usage Access if you want usage statistics and accumulated time limits.
+5. In **Settings → Permissions and home**, consent to in-use protection and enable Accessibility if you want warnings and automatic return to Home at blocking limits.
 
-## Licencia y soporte
+Sillpa requires Android 10 or later. The current version is a public preview tested on an emulator. Physical device testing and Google Play publication are pending. In-use protection is voluntary and requires Accessibility permission. Accumulated daily limits also require Usage Access. You can change your launcher or revoke permissions in Android settings.
 
-El uso y la distribución del APK oficial íntegro son gratuitos bajo la [licencia de Sillpa](LICENSE). El código fuente propio se mantiene en un repositorio privado. Los componentes de terceros conservan sus [licencias y avisos](THIRD_PARTY_NOTICES.md).
+Read the [release notes](RELEASE-NOTES.md) for changes and verification details.
 
-Reporta errores y sugerencias en [Issues](https://github.com/PiskoreLabs/sillpa/issues). Indica el modelo de teléfono, la versión de Android y los pasos para reproducir el problema. Evita compartir datos personales o listas de aplicaciones instaladas.
+## Licensing and support
 
-Mantenedor: [Zapayox30](https://github.com/Zapayox30). Contacto: sandrorgx30@gmail.com.
+The original, unmodified official APK may be used and redistributed free of charge under the [Sillpa license](LICENSE) ([English translation](LICENSE.en.md)). The proprietary application source code is maintained in a private repository. Third-party components retain their respective [licenses and notices](THIRD_PARTY_NOTICES.md).
 
-## English
+Report bugs and suggestions through [GitHub Issues](https://github.com/PiskoreLabs/sillpa/issues). Include your phone model, Android version and steps to reproduce the issue. Avoid sharing personal information or lists of installed apps.
 
-Sillpa Simple is a free minimal Android launcher by Piskore Labs, part of PiskoreAI. Choose favorites, set voluntary usage limits and focus modes, and view local usage statistics. With optional Usage access and Accessibility protection enabled, Sillpa shows a one-minute warning and returns home at blocking limits. Download the signed APK from the official release. Android 10 or newer is required. This is a public preview; physical device testing and Google Play publication are pending. All usage data stays on the device. The original, unmodified APK may be used and shared free of charge under the [license](LICENSE).
+Maintained by [Zapayox30](https://github.com/Zapayox30). Contact sandrorgx30@gmail.com.
